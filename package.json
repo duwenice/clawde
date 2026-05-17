@@ -1,0 +1,36 @@
+{
+  "name": "clawde",
+  "version": "0.1.0",
+  "description": "An ASCII pet that lives in your Claude Code terminal and reacts to what Claude is doing.",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "terminal",
+    "pet",
+    "ascii",
+    "cli"
+  ],
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "clawde": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
